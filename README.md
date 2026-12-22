@@ -83,3 +83,9 @@ python tools/package_release.py
 The ZIP and its SHA-256 checksum are written to `dist/`. No extraction of your game, local credentials or personal save data is required.
 
 See [CREDITS.md](CREDITS.md) for the underlying menu work and tools, and [CHANGELOG.md](CHANGELOG.md) for release notes.
+
+## License
+
+Touchline’s original contributions to this menu are licensed under the [PolyForm Noncommercial License 1.0.0](LICENSE). You may use, modify and share them for noncommercial purposes under those terms. When sharing, include the license text or its official URL and retain the Required Notice in the license file.
+
+Game assets, fonts, third-party tools, code and trademarks remain subject to their owners’ terms. See [Credits](CREDITS.md) for attribution.
